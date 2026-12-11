@@ -15,12 +15,10 @@
 
 <p align="center">
   <em>
-    Aprendiendo cada día un poquito más. <br><img align="right" width=200px  src="https://pa1.narvii.com/6580/8098c6e9207376889eeb0532d9f5a0723c4d73f5_hq.gif" /> 
+    Aprendiendo cada día un poquito más.
   </em> 
   
 </p>
-
-<br><br><br>
 
 <!--
 ## :checkered_flag: Últimos Trabajos - Disponible en <a href="https://play.google.com/store/apps/developer?id=Copito+System"> Play Store </a>
